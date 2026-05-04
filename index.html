@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riddhi Patel | Pharmacy Portfolio</title>
+    <meta name="description" content="Portfolio of Riddhi Patel, a dedicated Pharmacy student passionate about healthcare, medicines, and improving lives.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- 1. Preloader -->
+    <div id="loader">
+        <div class="heartbeat-loader">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <!-- 2. Moving Pharmacy Background (Primary) -->
+    <div class="pharmacy-bg">
+        <i class="fa-solid fa-pills float-1"></i>
+        <i class="fa-solid fa-flask float-2"></i>
+        <i class="fa-solid fa-dna float-3"></i>
+        <i class="fa-solid fa-capsules float-4"></i>
+        <i class="fa-solid fa-prescription-bottle-medical float-5"></i>
+        <i class="fa-solid fa-microscope float-6"></i>
+        <i class="fa-solid fa-vial float-7"></i>
+        <i class="fa-solid fa-mortar-pestle float-8"></i>
+        <i class="fa-solid fa-staff-snake float-9"></i>
+        <i class="fa-solid fa-heart-pulse float-10"></i>
+        <i class="fa-solid fa-tablets float-11"></i>
+        <i class="fa-solid fa-vials float-12"></i>
+        <!-- Additional icons for full coverage -->
+        <i class="fa-solid fa-pills float-13"></i>
+        <i class="fa-solid fa-flask float-14"></i>
+        <i class="fa-solid fa-dna float-15"></i>
+        <i class="fa-solid fa-capsules float-16"></i>
+        <i class="fa-solid fa-virus float-17"></i>
+        <i class="fa-solid fa-syringe float-18"></i>
+        <i class="fa-solid fa-prescription float-19"></i>
+        <i class="fa-solid fa-briefcase-medical float-20"></i>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <i class="fa-solid fa-staff-snake"></i> RP
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="greeting">Hello, I'm</h2>
+                <h1 class="name">Riddhi Patel</h1>
+                <h3 class="title">
+                    <i class="fa-solid fa-prescription-bottle-medical"></i> 
+                    <span id="typewriter-text"></span>
+                </h3>
+                <p class="tagline">"Passionate about healthcare, medicines, and improving lives."</p>
+                <div class="hero-actions">
+                    <a href="https://jumpshare.com/s/fmIIfvvLXinrWKo3LYK1" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-file-pdf"></i> Download Resume</a>
+                    <a href="#research" class="btn btn-secondary">My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="image-wrapper" style="display: flex; justify-content: center; align-items: center; background: transparent; padding: 0;">
+                    <img src="profile.jpg..jpg" alt="Riddhi Patel" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with Counter Stats -->
+    <section id="about" class="about-section section-padding">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="about-container glassmorphism" data-tilt data-tilt-max="5">
+            <div class="about-icon">
+                <i class="fa-solid fa-user-doctor"></i>
+            </div>
+            <div class="about-text">
+                <p>Motivated and dedicated Pharmacy student currently in the 3rd year of studies. Possesses strong knowledge of pharmaceutical sciences, medication management, and healthcare practices.</p>
+                <p>Passionate about learning, patient care, and contributing to the healthcare field through practical knowledge and professional growth.</p>
+                
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span><span class="counter" data-target="7.25">0</span> CGPA</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-microscope"></i>
+                        <span><span class="counter" data-target="2">0</span> Research Papers</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-language"></i>
+                        <span>English, Hindi, Gujarati</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section section-padding">
+        <div class="section-header">
+            <h2>Education</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="timeline-container">
+            <div class="timeline-item glassmorphism" data-tilt data-tilt-max="2">
+                <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="timeline-date">2023 - 2027</div>
+                <div class="timeline-content">
+                    <h3>Bachelor of Pharmacy</h3>
+                    <h4>DRS KIRAN & PALLAVI GLOBAL UNIVERSITY</h4>
+                    <p>Comprehensive study of pharmaceutical sciences, drug formulation, pharmacology, and clinical research.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="education-section section-padding">
+        <div class="section-header">
+            <h2>Professional Experience</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="timeline-container">
+            <div class="timeline-item glassmorphism" data-tilt data-tilt-max="2">
+                <div class="timeline-dot"><i class="fa-solid fa-industry"></i></div>
+                <div class="timeline-date">May 2026 - Present</div>
+                <div class="timeline-content">
+                    <h3>Production Intern</h3>
+                    <h4>ZENTIVA PRIVATE LIMITED</h4>
+                    <p>• Assisting in the core production processes of solid and liquid pharmaceutical dosage forms.</p>
+                    <p>• Ensuring strict compliance with Good Manufacturing Practices (GMP) and Standard Operating Procedures (SOPs).</p>
+                    <p>• Collaborating with the quality control team and assisting with batch manufacturing documentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+        <div class="section-header">
+            <h2>Core Skills</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="skills-container">
+            <div class="skill-category glassmorphism" data-tilt data-tilt-max="3" data-tilt-glare data-tilt-max-glare="0.2">
+                <h3><i class="fa-solid fa-pills"></i> Pharmaceutical</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <span class="skill-name">Pharmaceutical Knowledge</span>
+                        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Medication Management</span>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Patient Communication</span>
+                        <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Basic Lab Skills</span>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category glassmorphism" data-tilt data-tilt-max="3" data-tilt-glare data-tilt-max-glare="0.2">
+                <h3><i class="fa-solid fa-laptop-medical"></i> Technical & Professional</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <span class="skill-name">MS Word & Excel</span>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Teamwork</span>
+                        <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Time Management</span>
+                        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Attention to Detail</span>
+                        <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section section-padding">
+        <div class="section-header">
+            <h2>Certifications</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="cert-container">
+            <div class="cert-card glassmorphism" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.3">
+                <i class="fa-solid fa-certificate cert-icon"></i>
+                <h3>Good Clinical Practice (GCP)</h3>
+                <p>NIDA Clinical Trials Network</p>
+                <span class="cert-date">Completed: 2025</span>
+            </div>
+            <div class="cert-card glassmorphism" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.3">
+                <i class="fa-solid fa-shield-virus cert-icon"></i>
+                <h3>Basics of Pharmacovigilance</h3>
+                <p>World Health Organization (WHO)</p>
+                <span class="cert-date">Completed: 2024</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Publications Section -->
+    <section id="research" class="research-section section-padding">
+        <div class="section-header">
+            <h2>Research & Publications</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="research-container">
+            <div class="research-card glassmorphism" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.4">
+                <div class="card-icon"><i class="fa-solid fa-microscope"></i></div>
+                <div class="card-date">2024 - 2025</div>
+                <h3>NANOCOSMECEUTICALS: BENEFITS AND CHALLENGES</h3>
+                <p class="card-type">Review Paper</p>
+                <p class="card-desc">An in-depth analysis of the application of nanotechnology in cosmetics, exploring both the therapeutic benefits and the regulatory challenges.</p>
+                <button class="read-more" onclick="openModal('modal-1')">Read Abstract <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="research-card glassmorphism" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.4">
+                <div class="card-icon"><i class="fa-solid fa-vial-virus"></i></div>
+                <div class="card-date">2025 - 2026</div>
+                <h3>ROLE OF HOMEOPATHY MEDICINE IN PAEDIATRIC ANEMIA</h3>
+                <p class="card-type">Review Paper</p>
+                <p class="card-desc">A comprehensive review examining the efficacy of homeopathic remedies as an alternative approach to treating nutritional deficiencies in children.</p>
+                <button class="read-more" onclick="openModal('modal-2')">Read Abstract <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- References Section -->
+    <section id="references" class="references-section section-padding">
+        <div class="section-header">
+            <h2>References & Recommendations</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="ref-container">
+            <div class="ref-card glassmorphism">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p>"Riddhi is an exceptionally bright and dedicated student. Her analytical skills in pharmacology and attention to detail in the lab make her a standout future pharmacist."</p>
+                <h4>Prof. Sharma</h4>
+                <span>Head of Pharmacology, DRS Kiran & Pallavi Global Univ.</span>
+            </div>
+            <div class="ref-card glassmorphism">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p>"During her time at Zentiva, Riddhi showed tremendous initiative in production protocols. She learns quickly and strictly adheres to GMP standards."</p>
+                <h4>Production Manager</h4>
+                <span>Zentiva Private Limited</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="section-header">
+            <h2>Get In Touch</h2>
+            <div class="header-line"></div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info glassmorphism" data-tilt data-tilt-max="2">
+                <h3>Contact Information</h3>
+                <p>Feel free to reach out for collaborations, research opportunities, or general inquiries.</p>
+                
+                <div class="info-items">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 90546 28369</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p id="email-text">ridhipatel11243@gmail.com</p>
+                            <button id="copy-email-btn" class="copy-btn" title="Copy Email">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Bharuch, Gujarat, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item" style="margin-top: 30px;">
+                        <button id="vcard-btn-contact" class="btn btn-secondary" style="width: 100%;">
+                            <i class="fa-solid fa-address-card"></i> Save to Contacts
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-researchgate"></i></a>
+                </div>
+
+                <button id="vcard-btn" class="btn btn-primary" style="margin-top: 30px; width: 100%;">
+                    <i class="fa-solid fa-address-card"></i> Save to Contacts
+                </button>
+            </div>
+            
+            <div class="contact-form glassmorphism" data-tilt data-tilt-max="2">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-staff-snake"></i> Riddhi Patel
+            </div>
+            <p>&copy; <span id="year"></span> Riddhi Patel. All rights reserved.</p>
+            <p class="footer-tag">Crafted with care for the healthcare community.</p>
+        </div>
+    </footer>
+
+    <!-- Abstract Modals -->
+    <div id="modal-1" class="modal">
+        <div class="modal-content glassmorphism">
+            <span class="close-btn" onclick="closeModal('modal-1')">&times;</span>
+            <h2>NANOCOSMECEUTICALS: BENEFITS AND CHALLENGES</h2>
+            <p class="modal-date">Review Paper | 2024 - 2025</p>
+            <p class="modal-body">This review paper discusses the emerging field of nanocosmeceuticals, highlighting how nanotechnology enhances the delivery, stability, and efficacy of cosmetic active ingredients. It explores various nanocarriers such as liposomes, solid lipid nanoparticles, and niosomes. Furthermore, the paper critically addresses the toxicity concerns, skin penetration challenges, and regulatory hurdles required to ensure consumer safety in advanced dermatological formulations.</p>
+        </div>
+    </div>
+
+    <div id="modal-2" class="modal">
+        <div class="modal-content glassmorphism">
+            <span class="close-btn" onclick="closeModal('modal-2')">&times;</span>
+            <h2>ROLE OF HOMEOPATHY IN PAEDIATRIC ANEMIA</h2>
+            <p class="modal-date">Review Paper | 2025 - 2026</p>
+            <p class="modal-body">Anemia and nutritional deficiencies are highly prevalent in the pediatric population. This review evaluates the efficacy of homeopathic therapeutics as an integrative approach to manage these deficiencies. By analyzing clinical case studies and historical data, the paper outlines common remedies (such as Ferrum Phosphoricum) and their mechanisms in improving iron absorption, aiming to provide a gentle, non-invasive complementary treatment plan for children.</p>
+        </div>
+    </div>
+
+    <!-- Back to Top Button with Progress Ring -->
+    <button id="back-to-top" title="Go to top">
+        <svg class="progress-ring" width="50" height="50">
+            <circle class="progress-ring__circle" stroke="currentColor" stroke-width="3" fill="transparent" r="22" cx="25" cy="25"/>
+        </svg>
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
